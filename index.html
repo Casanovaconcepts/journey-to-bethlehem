@@ -1,0 +1,56 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex,nofollow">
+<title>Journey to Bethlehem · Suarez Entertainment · Casanova Concepts</title>
+<style>
+*{box-sizing:border-box}
+body,dialog{background:#101010;color:#fff;margin:0;font:500 14px/1.5 "Helvetica Neue",Arial,sans-serif}
+button,a{color:inherit;font:inherit;background:none;border:none;padding:8px 12px;cursor:pointer;text-decoration:none}
+button:focus-visible,a:focus-visible{outline:2px solid white;outline-offset:-3px}
+img{display:block;width:100%;height:auto}
+header{display:grid;grid-template-columns:55% 45%;background:#090909;text-align:center;position:relative;align-items:center}
+.intro{padding:28px 4%;min-width:0}
+h1,h2{font-weight:900;letter-spacing:-.055em;text-transform:uppercase}
+h1{font-size:6.4vw;line-height:.92;margin:30px auto;text-wrap:balance;overflow-wrap:anywhere}
+.intro p{font:600 clamp(10px,1vw,14px)/1.5 system-ui;letter-spacing:.14em;text-transform:uppercase;margin:10px 0}
+.intro .credit{margin-top:42px;color:#aaa}
+.intro .count{color:#bbb}
+.feature{position:relative;height:min(78svh,900px);align-self:stretch;min-width:0}
+#cover{display:block;padding:0;width:100%;height:100%;touch-action:pan-y}
+#cover img{position:absolute;inset:0;height:100%;object-fit:cover;object-position:center 35%;opacity:0;transition:opacity .75s}
+#cover img.on{opacity:1}
+nav,aside{display:flex;align-items:center;gap:4px;background:#101010;padding:14px 2vw}
+nav{position:sticky;top:0;z-index:2;border-bottom:1px solid #333}
+nav button{color:#bbb;border-radius:40px}nav button:hover,nav button[aria-pressed=true]{background:#303030;color:white}
+nav a{margin-left:auto;text-decoration:underline;text-underline-offset:5px;padding:0 8px}
+h2{font-size:clamp(23px,3.4vw,33px);margin:24px 2vw 20px}
+main{padding:0 2vw;columns:4 295px;column-gap:4px}
+article{position:relative;break-inside:avoid;margin-bottom:4px}
+article button:first-child{display:block;width:100%;padding:0;cursor:zoom-in}
+article img:hover{filter:brightness(1.08)}
+.heart,#prev,#next{position:absolute;background:#10101099;border-radius:50%;width:42px;height:42px;line-height:1;padding:0;font-size:24px;top:10px;right:10px}
+.heart[aria-pressed=true],#save[aria-pressed=true]{color:#111;background:white}
+footer,#note{text-align:center;color:#bbb;padding:40px 0}
+dialog{padding:0;border:0;width:100%;max-width:none;height:100dvh;max-height:none}
+dialog[open]{display:grid;grid-template-rows:auto minmax(0,1fr) auto}body:has(dialog[open]){overflow:hidden}
+section{overflow:auto}#large{height:100%;object-fit:contain;cursor:zoom-in}#large.big{width:200%;height:auto;cursor:zoom-out}
+#prev,#next{top:48%;font-size:34px}#prev{left:10px}aside :first-child{margin-right:auto}aside :last-child{margin-left:auto}
+@media(max-width:700px){
+header{display:flex;align-items:end;height:82svh}
+.feature{position:absolute;inset:0;height:100%}
+.intro{position:relative;z-index:1;width:100%;padding:100px 4% 12px;background:linear-gradient(transparent,#000e 72%);pointer-events:none}
+h1{font-size:11vw;margin:16px auto}.intro .credit{margin-top:20px}
+main{columns:2}nav,aside{font-size:13px}aside{flex-wrap:wrap}button,a{padding:8px}
+.heart{top:4px;right:4px;width:34px;height:34px;font-size:20px}}
+@media(prefers-reduced-motion:reduce){#cover img{transition:none}}
+
+</style>
+<header><div class="intro"><h1>Journey to<br>Bethlehem</h1><p>Suarez Entertainment</p><p>Dr. Phillips Center for the Performing Arts</p>
+<p class="credit">Casanova Concepts</p><p class="count">56 photographs</p></div>
+<div class="feature"><button id="cover"></button></div></header>
+<nav><button id="all">All</button><button id="fav"></button><a id="bulk" download="Journey-to-Bethlehem.zip" href="../Journey-to-Bethlehem.zip">Download all</a></nav>
+<p id="note" hidden>Tap the heart on a photo to save it to your favorites on this device.</p><h2>Photographs</h2><main></main>
+<footer><p>Favorites are saved in this browser.</p><a href="#">Back to top ↑</a></footer>
+<dialog aria-label="Photo viewer"><aside><span id="counter"></span><button id="play">Slideshow</button><button id="zoom">Zoom</button><button id="exit">Close ×</button></aside>
+<section><img id="large" alt="Journey to Bethlehem"></section>
+<button id="prev" aria-label="Previous">‹</button><button id="next" aria-label="Next">›</button>
+<aside><span id="file"></span><button id="save"></button><a id="single" download>↓ Download</a></aside></dialog>
+<script src="collection.js"></script><script src="zip.js"></script><script src="gallery.js?v=7"></script></html>
